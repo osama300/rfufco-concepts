@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رفوفكو | مستودعات تعمل وحدها</title>
+<meta name="description" content="رفوفكو تصنع رفوف المستودعات في سدير، وتصمّمها وتركّبها وتؤتمتها بالشاتل والمصاعد في الرياض وجدة والدمام وأبها.">
+<meta name="theme-color" content="#06080B">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="ملخص للوكلاء والنماذج اللغوية">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Readex+Pro:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/v4.css">
+<link rel="stylesheet" href="assets/css/xr.css">
+<link rel="stylesheet" href="assets/css/agent.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"#org","name":"شركة مصنع الصفوف الوطنية (رفوفكو)","alternateName":"RFUFCO","url":"https://rfufco.com.sa/","email":"info@rfufco.com.sa","telephone":"+966504221133","address":{"@type":"PostalAddress","addressLocality":"مدينة سدير للصناعة والأعمال","addressCountry":"SA"},"numberOfEmployees":150,"hasCredential":["SASO EN 15512","ISO 9001","TÜV"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"أين مصنع رفوفكو؟","acceptedAnswer":{"@type":"Answer","text":"في مدينة سدير للصناعة والأعمال على 25,000 م²، ولنا معارض في الرياض وجدة والدمام وأبها."}},
+{"@type":"Question","name":"كم ترفع الأتمتة سعة المستودع؟","acceptedAnswer":{"@type":"Answer","text":"حتى 70% مع الشاتل رباعي الاتجاهات، وتُسترد التكلفة في نحو سنتين."}}]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/img/logo.png" alt="">
+  <div class="ld-bar"><i id="ld-i"></i></div>
+  <span id="ld-n">00</span>
+</div>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" aria-label="رفوفكو، الصفحة الرئيسية"><img src="assets/img/logo.png" alt="رفوفكو" width="120" height="40"></a>
+  <nav class="nav" aria-label="الأقسام">
+    <a href="#journey">من اللفّة إلى المستودع</a>
+    <a href="#systems">الأنظمة</a>
+    <a href="#parts">الرف من الداخل</a>
+    <a href="#projects">المشاريع</a>
+  </nav>
+  <button class="pill" type="button" data-agent="lead">اطلب دراسة</button>
+</header>
+
+<main id="main">
+  <!-- 1. hero -->
+  <section class="hero" id="top" aria-labelledby="h1">
+    <div class="hero-pin">
+      <canvas id="hero3d" aria-hidden="true"></canvas>
+      <div class="hero-vig" aria-hidden="true"></div>
+      <div class="hero-in">
+        <p class="kicker"><i></i>مصنع سعودي · سدير · منذ 2024</p>
+        <h1 id="h1" class="mask"><span>مستودعات</span> <span>تعمل وحدها</span></h1>
+        <p class="hero-sub">نصنع الرف في سدير، ونصمّم المستودع حوله، ثم نؤتمته بالشاتل والمصاعد حتى يخزّن الطبالي بنفسه.</p>
+        <div class="hero-cta">
+          <button class="btn btn-o" type="button" data-agent="lead">ابدأ دراسة مستودعك</button>
+          <a class="btn btn-ghost" href="#journey">شاهد كيف نصنعه</a>
+        </div>
+      </div>
+      <div class="hero-meta" aria-hidden="true">
+        <div><b data-count="25000">0</b><span>م² مساحة المصنع</span></div>
+        <div><b data-count="18">0</b><span>م أطول قائم بقطعة واحدة</span></div>
+        <div><b data-count="70">0</b><span>٪ سعة إضافية مع الأتمتة</span></div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><i></i>مرّر للدخول</div>
+    </div>
+  </section>
+
+  <!-- 2. manifesto -->
+  <section class="mani" aria-label="من نحن">
+    <p class="mani-t" id="mani">لا نبيع رفوفاً. نصنع المساحة التي تنمو فيها تجارتك، من لفّة الحديد في سدير إلى آخر طبلية يضعها الشاتل في مكانها، بأيدٍ سعودية ومعايير أوروبية.</p>
+  </section>
+
+  <!-- 3. horizontal journey with cinematic photos -->
+  <section class="hz" id="journey" aria-labelledby="hz-h">
+    <div class="hz-pin">
+      <header class="hz-head">
+        <h2 id="hz-h">من اللفّة إلى المستودع</h2>
+        <div class="hz-prog" aria-hidden="true"><i id="hz-bar"></i></div>
+      </header>
+      <div class="hz-track" id="hz-track">
+        <article class="hz-card">
+          <figure><img src="assets/img/gen/coil.jpg" data-fb="assets/img/parts.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="لفّة حديد مجلفن تدخل خط التشكيل البارد" loading="lazy"></figure>
+          <div class="hz-txt"><span class="hz-n">01</span><h3>اللفّة</h3><p>حديد مجلفن يدخل خط التشكيل البارد في مصنعنا على 25,000 م² في سدير.</p></div>
+        </article>
+        <article class="hz-card">
+          <figure><img src="assets/img/gen/weld.jpg" data-fb="assets/img/parts.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="ذراع روبوت يلحم إطار رف" loading="lazy"></figure>
+          <div class="hz-txt"><span class="hz-n">02</span><h3>اللحام الروبوتي</h3><p>كل وصلة تُلحم بالروبوت، فتطابق القطعة الألف الرسم الهندسي كما تطابقه الأولى.</p></div>
+        </article>
+        <article class="hz-card">
+          <figure><img src="assets/img/gen/macro.jpg" data-fb="assets/img/parts.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="قائم أزرق مثقّب وعارضة برتقالية بقفل أمان" loading="lazy"></figure>
+          <div class="hz-txt"><span class="hz-n">03</span><h3>القطعة</h3><p>قوائم حتى 18 م بقطعة واحدة، وعوارض تحمل حتى 4.2 طن للمستوى، معتمدة وفق <bdi dir="ltr" style="white-space:nowrap">EN 15512</bdi>.</p></div>
+        </article>
+        <article class="hz-card">
+          <figure><img src="assets/img/gen/mezz.jpg" data-fb="assets/img/ecom.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="ميزانين من ثلاثة طوابق في مستودع تجارة إلكترونية" loading="lazy"></figure>
+          <div class="hz-txt"><span class="hz-n">04</span><h3>التركيب</h3><p>100 فني يركّبون الرفوف والميزانين في موقعك، من الرياض إلى أبها.</p></div>
+        </article>
+        <article class="hz-card">
+          <figure><img src="assets/img/gen/warehouse.jpg" data-fb="assets/img/hero.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="ممر مستودع آلي مضاء برفوف عالية" loading="lazy"></figure>
+          <div class="hz-txt"><span class="hz-n">05</span><h3>الأتمتة</h3><p>شاتل ومصاعد ICAM تخزّن الطبالي وتسترجعها وحدها، فترتفع السعة حتى 70%.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. exploded rack (interactive 3D) -->
+  <section class="xr" id="parts" aria-labelledby="xr-h">
+    <div class="xr-pin">
+      <div class="xr-copy wrap">
+        <div class="xr-txt">
+          <p class="eyebrow">الرف من الداخل</p>
+          <h2 id="xr-h">فكّك الرف قطعةً قطعة</h2>
+          <p class="xr-p">مرّر لتتفكّك وحدة رفوف كاملة أمامك، ثم تعود فتُركَّب وتحمل الطبالي.</p>
+          <ol class="xr-list" id="xr-list">
+            <li data-k="upright"><b>قائم مثقّب</b><span>قطعة واحدة حتى 18 م، ثقوب كل 50 مم</span></li>
+            <li data-k="beam"><b>عارضة صندوقية</b><span>تحمل حتى 4.2 طن للمستوى</span></li>
+            <li data-k="conn"><b>وصلة ملحومة بالروبوت</b><span>تتطابق مع الرسم الهندسي في كل قطعة</span></li>
+            <li data-k="pin"><b>قفل أمان</b><span>يمنع العارضة من الخروج عند الاصطدام</span></li>
+            <li data-k="brace"><b>إطار بتقوية قُطرية</b><span>مجلفن، يوزّع الحمل على القائمين</span></li>
+            <li data-k="base"><b>قاعدة القائم</b><span>تنقل الحمل إلى أرضية المستودع</span></li>
+            <li data-k="anchor"><b>براغي التثبيت</b><span>تُثبَّت في الخرسانة لكل قاعدة</span></li>
+            <li data-k="guard"><b>حامي القائم</b><span>يصدّ ضربات الرافعة الشوكية</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="xr-stage">
+        <canvas id="xr3d" aria-label="نموذج ثلاثي الأبعاد لوحدة رفوف تتفكك إلى أجزائها"></canvas>
+        <div class="xr-labels" aria-hidden="true">
+          <span data-k="upright">قائم مثقّب</span><span data-k="beam">عارضة صندوقية</span><span data-k="conn">وصلة ملحومة</span><span data-k="pin">قفل أمان</span>
+          <span data-k="brace">تقوية قُطرية</span><span data-k="base">قاعدة</span><span data-k="anchor">براغي تثبيت</span><span data-k="guard">حامي القائم</span>
+        </div>
+        <div class="xr-prog" aria-hidden="true"><i id="xr-bar"></i><span id="xr-state">مُركَّب</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. systems accordion -->
+  <section class="sys" id="systems" aria-labelledby="sys-h">
+    <div class="wrap sys-head">
+      <h2 id="sys-h">نظام لكل بضاعة</h2>
+      <p>مرّر المؤشر على أي نظام لتفتحه. وإن لم تعرف أيها يناسبك، اسأل راشد.</p>
+    </div>
+    <div class="acc" id="acc">
+      <article class="acc-i on" tabindex="0">
+        <img src="assets/img/gen/warehouse.jpg" data-fb="assets/img/hero.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="" loading="lazy">
+        <div class="acc-t"><h3>شاتل رباعي الاتجاهات</h3><p>كتلة تخزين بلا ممرات رافعات. الشاتل يحمل الطبلية في الاتجاهات الأربعة، والمصعد يرفعها لمستواها.</p><span class="acc-k">حتى 70% سعة إضافية</span></div>
+      </article>
+      <article class="acc-i" tabindex="0">
+        <img src="assets/img/hero.webp" alt="" loading="lazy">
+        <div class="acc-t"><h3>رفوف طبالي انتقائية</h3><p>وصول مباشر لكل طبلية. الخيار الأمثل حين تتنوع الأصناف وتكثر الحركة.</p><span class="acc-k">قوائم حتى 18 م</span></div>
+      </article>
+      <article class="acc-i" tabindex="0">
+        <img src="assets/img/gen/mezz.jpg" data-fb="assets/img/ecom.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="" loading="lazy">
+        <div class="acc-t"><h3>ميزانين وأرفف كراتين</h3><p>طابق أو طابقان فوق المساحة نفسها، ومعها مسارات فرز للطرود.</p><span class="acc-k">10,000 طرد في الوردية</span></div>
+      </article>
+      <article class="acc-i" tabindex="0">
+        <img src="assets/img/sectors.webp" alt="" loading="lazy">
+        <div class="acc-t"><h3>ممرات ضيقة VNA</h3><p>ممرات أضيق ورفوف أعلى، مع رافعات موجّهة تعمل بين الرفوف بأمان.</p><span class="acc-k">ممر 1.9 م فقط</span></div>
+      </article>
+      <article class="acc-i" tabindex="0">
+        <img src="assets/img/ecom.webp" alt="" loading="lazy">
+        <div class="acc-t"><h3>درايف إن وكانتليفر</h3><p>تخزين كثيف للبضاعة المتشابهة، وأذرع ممتدة للأطوال والكويلات.</p><span class="acc-k">أعلى كثافة للصنف الواحد</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 6. numbers -->
+  <section class="nums" aria-label="رفوفكو بالأرقام">
+    <div class="marq" aria-hidden="true"><div class="marq-in">
+      <span>25,000 م²</span><i></i><span>18 م بقطعة واحدة</span><i></i><span>4.2 طن للمستوى</span><i></i><span>150 موظفاً</span><i></i><span>صُنع في السعودية</span><i></i>
+      <span>25,000 م²</span><i></i><span>18 م بقطعة واحدة</span><i></i><span>4.2 طن للمستوى</span><i></i><span>150 موظفاً</span><i></i><span>صُنع في السعودية</span><i></i>
+    </div></div>
+    <div class="wrap nums-g">
+      <div><b data-count="25000">0</b><span>م² مصنع في سدير</span></div>
+      <div><b data-count="100">0</b><span>فني تركيب وصيانة</span></div>
+      <div><b data-count="4">0</b><span>معارض: الرياض، جدة، الدمام، أبها</span></div>
+      <div><b data-count="2">0</b><span>سنتان تقريباً لاسترداد تكلفة الأتمتة</span></div>
+    </div>
+  </section>
+
+  <!-- 7. projects list with cursor image -->
+  <section class="proj" id="projects" aria-labelledby="pj-h">
+    <div class="wrap">
+      <h2 id="pj-h">مستودعات شغّلناها</h2>
+      <ul class="pj-list">
+        <li data-img="assets/img/hero.webp"><span class="pj-n">هيونداي موتورز</span><span class="pj-d">رفوف قطع الغيار</span><span class="pj-y">السيارات</span></li>
+        <li data-img="assets/img/ecom.webp"><span class="pj-n">شركة عطور</span><span class="pj-d">فرز آلي، 10,000 طرد في الوردية</span><span class="pj-y">التجارة الإلكترونية</span></li>
+        <li data-img="assets/img/parts.webp"><span class="pj-n">مستودع حديد</span><span class="pj-d">2,700 م²، 4.2 طن للمستوى</span><span class="pj-y">الصناعة</span></li>
+        <li data-img="assets/img/gen/mezz.jpg" data-fb="assets/img/sectors.webp"><span class="pj-n">مستودع تجارة إلكترونية</span><span class="pj-d">ميزانين بثلاثة طوابق وأرفف كراتين</span><span class="pj-y">التجزئة</span></li>
+      </ul>
+    </div>
+    <div class="pj-float" id="pj-float" aria-hidden="true"><img alt=""></div>
+  </section>
+
+  <!-- 8. partners -->
+  <section class="ptn" aria-label="شركاؤنا">
+    <div class="marq marq-s" aria-hidden="true"><div class="marq-in">
+      <span>ICAM</span><span>Automha</span><span>Euroroll</span><span>KBS</span><span>SASO</span><span>ISO 9001</span><span>TÜV</span><span>صُنع في السعودية</span>
+      <span>ICAM</span><span>Automha</span><span>Euroroll</span><span>KBS</span><span>SASO</span><span>ISO 9001</span><span>TÜV</span><span>صُنع في السعودية</span>
+    </div></div>
+    <p class="sr">شركاؤنا: ICAM، Automha، Euroroll، KBS. شهاداتنا: SASO، ISO 9001، TÜV، صُنع في السعودية.</p>
+  </section>
+
+  <!-- 9. CTA with the agent -->
+  <section class="end" id="quote" aria-labelledby="end-h">
+    <div class="end-bg"><img src="assets/img/gen/warehouse.jpg" data-fb="assets/img/hero.webp" onerror="this.onerror=null;this.src=this.dataset.fb" alt="" loading="lazy"></div>
+    <div class="wrap end-in">
+      <h2 id="end-h" class="mask"><span>مستودعك القادم</span> <span>يبدأ بمحادثة</span></h2>
+      <p>لا نماذج طويلة. قل لراشد عن مستودعك بالكتابة أو بصوتك، فيحسب السعة ويرفع طلبك للمهندس المختص.</p>
+      <div class="end-cta">
+        <button class="btn btn-o" type="button" data-agent="text">تحدّث مع راشد</button>
+        <button class="btn btn-ghost" type="button" data-agent="voice">تحدّث بصوتك</button>
+        <a class="btn btn-ghost" href="https://wa.me/966504221133" target="_blank" rel="noopener">واتساب المبيعات</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <img src="assets/img/logo.png" alt="رفوفكو" width="110" height="36">
+    <p>شركة مصنع الصفوف الوطنية · مدينة سدير للصناعة والأعمال</p>
+    <p><a href="mailto:info@rfufco.com.sa">info@rfufco.com.sa</a> · <a href="tel:+966504221133"><bdi dir="ltr">+966 50 422 1133</bdi></a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="module" src="assets/js/v4.js"></script>
+</body>
+</html>
